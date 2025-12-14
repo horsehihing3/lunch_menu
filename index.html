@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>점심 메뉴 룰렛</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ 점심 메뉴 룰렛</h1>
+        
+        <div class="menu-input-section">
+            <div class="input-group">
+                <input type="text" id="menuInput" placeholder="메뉴를 입력하세요 (예: 김치찌개)">
+                <button id="addMenuBtn">추가</button>
+            </div>
+            <div class="menu-list" id="menuList">
+                <div class="menu-item">
+                    <span>김치찌개</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>된장찌개</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>비빔밥</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>제육볶음</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>불고기</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>떡볶이</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>치킨</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>파스타</span>
+                    <button class="remove-btn">×</button>
+                </div>
+                <div class="menu-item">
+                    <span>햄버거</span>
+                    <button class="remove-btn">×</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="roulette-section">
+            <div class="roulette-container">
+                <div class="pointer-top"></div>
+                <div class="roulette" id="roulette">
+                    <div class="roulette-center"></div>
+                </div>
+            </div>
+            <button id="spinBtn" class="spin-button">룰렛 돌리기</button>
+            <div id="result" class="result"></div>
+        </div>
+    </div>
+
+    <!-- 결과 팝업 모달 -->
+    <div id="resultModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎉 오늘의 메뉴 🎉</h2>
+            </div>
+            <div class="modal-body">
+                <div id="selectedMenu" class="selected-menu"></div>
+            </div>
+            <button id="closeModal" class="close-btn">확인</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

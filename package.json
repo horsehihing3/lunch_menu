@@ -1,0 +1,13 @@
+{
+  "name": "lunch-roulette",
+  "version": "1.0.0",
+  "description": "점심 메뉴 선택 룰렛 앱",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o"
+  },
+  "keywords": ["roulette", "lunch", "menu"],
+  "author": "",
+  "license": "MIT"
+}
+
